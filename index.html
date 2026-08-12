@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王阳 & 陆弈君 · Carl & Yolanda · 2026.10.03</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Noto+Serif+SC:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #FAF8F2;
+      --cream-dark: #F2EFE6;
+      --gold: #B8954A;
+      --gold-light: #D4AF6A;
+      --gold-pale: #EDD98A22;
+      --sage: #7A9E7E;
+      --sage-light: #A8C4AA;
+      --sage-pale: #E8F0E8;
+      --text: #3A3228;
+      --text-light: #6B5F52;
+      --text-pale: #9E9189;
+      --white: #FFFFFF;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: 'Montserrat', 'Noto Serif SC', serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px;
+      position: relative;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .hero-botanical {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .hero-botanical svg {
+      position: absolute;
+      opacity: 0.18;
+    }
+
+    .hero-botanical .tl { top: -20px; left: -20px; width: 340px; transform: rotate(0deg); }
+    .hero-botanical .tr { top: -20px; right: -20px; width: 340px; transform: scaleX(-1); }
+    .hero-botanical .bl { bottom: -20px; left: -20px; width: 260px; transform: scaleY(-1); }
+    .hero-botanical .br { bottom: -20px; right: -20px; width: 260px; transform: scale(-1); }
+
+    .gold-line {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 0 auto;
+    }
+
+    .hero-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+
+    .hero-names-cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: clamp(36px, 8vw, 68px);
+      font-weight: 300;
+      color: var(--text);
+      letter-spacing: 12px;
+      line-height: 1.2;
+      margin: 12px 0;
+    }
+
+    .hero-ampersand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 10vw, 90px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--gold);
+      line-height: 1;
+      margin: 0 16px;
+    }
+
+    .hero-names-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(22px, 5vw, 40px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--text-light);
+      letter-spacing: 3px;
+      margin: 8px 0 28px;
+    }
+
+    .hero-date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(18px, 4vw, 28px);
+      letter-spacing: 6px;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+
+    .hero-venue-hero {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 14px;
+      color: var(--text-pale);
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      animation: float 2s ease-in-out infinite;
+    }
+
+    .scroll-hint span {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-pale);
+    }
+
+    .scroll-arrow {
+      width: 16px;
+      height: 16px;
+      border-right: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      transform: rotate(45deg);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(6px); }
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 80px 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 48px;
+      justify-content: center;
+    }
+
+    .section-label .line {
+      flex: 1;
+      max-width: 80px;
+      height: 1px;
+      background: var(--gold-light);
+    }
+
+    .section-label-text {
+      text-align: center;
+    }
+
+    .section-label-text .cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text);
+      letter-spacing: 4px;
+      display: block;
+    }
+
+    .section-label-text .en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px;
+      font-style: italic;
+      letter-spacing: 3px;
+      color: var(--gold);
+      display: block;
+    }
+
+    /* ── DETAILS CARDS ── */
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .detail-card {
+      background: var(--white);
+      border: 1px solid #E8E2D8;
+      border-radius: 4px;
+      padding: 32px 24px;
+      text-align: center;
+      position: relative;
+    }
+
+    .detail-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 40px; height: 2px;
+      background: var(--gold);
+    }
+
+    .detail-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .detail-title {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 13px;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .detail-title-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-style: italic;
+      color: var(--text-pale);
+      margin-bottom: 10px;
+    }
+
+    .detail-main {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 18px;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    .detail-sub {
+      font-size: 12px;
+      color: var(--text-pale);
+      margin-top: 4px;
+      line-height: 1.6;
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 0 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .divider .line {
+      flex: 1;
+      height: 1px;
+      background: #E0D9CF;
+    }
+
+    .divider-leaf {
+      color: var(--sage);
+      font-size: 20px;
+    }
+
+    /* ── VENUE ── */
+    .venue-block {
+      background: var(--white);
+      border: 1px solid #E8E2D8;
+      border-radius: 4px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .venue-name-cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 24px;
+      font-weight: 400;
+      letter-spacing: 4px;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .venue-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .venue-address {
+      font-size: 13px;
+      color: var(--text-light);
+      line-height: 2;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding: 12px 28px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-family: 'Montserrat', sans-serif;
+      transition: all 0.3s;
+      border-radius: 2px;
+    }
+
+    .map-btn:hover {
+      background: var(--gold);
+      color: var(--white);
+    }
+
+    /* ── GETTING THERE ── */
+    .transport-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .transport-route {
+      background: var(--white);
+      border: 1px solid #E8E2D8;
+      border-radius: 4px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .route-header {
+      background: var(--sage-pale);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .route-icon { font-size: 20px; }
+
+    .route-title-cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--text);
+      letter-spacing: 2px;
+    }
+
+    .route-title-en {
+      font-size: 11px;
+      font-style: italic;
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--sage);
+      letter-spacing: 1px;
+    }
+
+    .route-body {
+      padding: 20px 24px;
+    }
+
+    .route-step {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 14px;
+      align-items: flex-start;
+    }
+
+    .route-step:last-child { margin-bottom: 0; }
+
+    .step-num {
+      min-width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--gold-pale);
+      border: 1px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    .step-text {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--text-light);
+    }
+
+    .step-text strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .step-text .en {
+      display: block;
+      font-style: italic;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      color: var(--text-pale);
+    }
+
+    /* ── ATTRACTIONS ── */
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .attraction-card {
+      background: var(--white);
+      border: 1px solid #E8E2D8;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: box-shadow 0.3s;
+    }
+
+    .attraction-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    }
+
+    .attraction-visual {
+      height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sage-pale);
+      font-size: 48px;
+    }
+
+    .attraction-body {
+      padding: 20px;
+    }
+
+    .attraction-name-cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .attraction-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .attraction-desc {
+      font-size: 12px;
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    /* ── RSVP ── */
+    .rsvp-section {
+      background: var(--white);
+      border: 1px solid #E8E2D8;
+      border-radius: 4px;
+      padding: 48px 40px;
+    }
+
+    .rsvp-note {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-light);
+      margin-bottom: 36px;
+      line-height: 1.8;
+    }
+
+    .rsvp-note .cn { display: block; font-family: 'Noto Serif SC', serif; font-size: 14px; }
+    .rsvp-note .en { display: block; font-style: italic; font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--text-pale); }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .rsvp-section { padding: 32px 20px; }
+      .venue-block { padding: 24px 16px; }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full { grid-column: 1 / -1; }
+
+    label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-pale);
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    label .cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: none;
+      color: var(--text-light);
+      margin-right: 4px;
+    }
+
+    input, select, textarea {
+      border: 1px solid #DDD6CC;
+      border-radius: 2px;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-family: 'Montserrat', 'Noto Serif SC', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.3s;
+      width: 100%;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    select { cursor: pointer; }
+
+    .hotel-fields {
+      display: none;
+      grid-column: 1 / -1;
+      display: none;
+    }
+
+    .hotel-fields.visible {
+      display: contents;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: var(--text);
+      color: var(--cream);
+      border: none;
+      cursor: pointer;
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 400;
+      transition: background 0.3s;
+      border-radius: 2px;
+      margin-top: 8px;
+    }
+
+    .submit-btn:hover { background: var(--gold); }
+
+    .success-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      background: var(--sage-pale);
+      border-radius: 4px;
+      margin-top: 20px;
+    }
+
+    .success-msg .cn {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 18px;
+      color: var(--sage);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .success-msg .en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      font-style: italic;
+      color: var(--text-pale);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 60px 24px;
+      background: var(--cream-dark);
+      border-top: 1px solid #E0D9CF;
+    }
+
+    .footer-names {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-style: italic;
+      color: var(--text);
+      letter-spacing: 2px;
+      margin: 16px 0 8px;
+    }
+
+    .footer-date {
+      font-size: 12px;
+      letter-spacing: 4px;
+      color: var(--text-pale);
+    }
+
+    /* ── BOTANICAL SVG ILLUSTRATIONS ── */
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-botanical">
+    <!-- Top-left branch -->
+    <svg class="tl" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10 290 C40 220, 80 180, 120 140" stroke="#7A9E7E" stroke-width="1.5" fill="none"/>
+      <ellipse cx="95" cy="165" rx="30" ry="14" fill="#7A9E7E" transform="rotate(-40 95 165)"/>
+      <ellipse cx="130" cy="135" rx="25" ry="12" fill="#A8C4AA" transform="rotate(-55 130 135)"/>
+      <ellipse cx="70" cy="195" rx="22" ry="10" fill="#7A9E7E" transform="rotate(-20 70 195)"/>
+      <path d="M80 220 C100 200, 140 180, 150 160" stroke="#7A9E7E" stroke-width="1" fill="none"/>
+      <ellipse cx="130" cy="175" rx="18" ry="8" fill="#A8C4AA" transform="rotate(-50 130 175)"/>
+      <circle cx="155" cy="158" r="4" fill="#D4AF6A" opacity="0.6"/>
+      <circle cx="148" cy="145" r="3" fill="#D4AF6A" opacity="0.5"/>
+      <circle cx="162" cy="150" r="2.5" fill="#D4AF6A" opacity="0.4"/>
+    </svg>
+    <!-- Top-right branch (mirror) -->
+    <svg class="tr" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10 290 C40 220, 80 180, 120 140" stroke="#7A9E7E" stroke-width="1.5" fill="none"/>
+      <ellipse cx="95" cy="165" rx="30" ry="14" fill="#7A9E7E" transform="rotate(-40 95 165)"/>
+      <ellipse cx="130" cy="135" rx="25" ry="12" fill="#A8C4AA" transform="rotate(-55 130 135)"/>
+      <ellipse cx="70" cy="195" rx="22" ry="10" fill="#7A9E7E" transform="rotate(-20 70 195)"/>
+      <path d="M80 220 C100 200, 140 180, 150 160" stroke="#7A9E7E" stroke-width="1" fill="none"/>
+      <ellipse cx="130" cy="175" rx="18" ry="8" fill="#A8C4AA" transform="rotate(-50 130 175)"/>
+      <circle cx="155" cy="158" r="4" fill="#D4AF6A" opacity="0.6"/>
+      <circle cx="148" cy="145" r="3" fill="#D4AF6A" opacity="0.5"/>
+    </svg>
+    <!-- Bottom-left -->
+    <svg class="bl" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10 250 C50 210, 90 180, 110 150" stroke="#7A9E7E" stroke-width="1.5" fill="none"/>
+      <ellipse cx="80" cy="195" rx="28" ry="12" fill="#A8C4AA" transform="rotate(-30 80 195)"/>
+      <ellipse cx="108" cy="158" rx="22" ry="10" fill="#7A9E7E" transform="rotate(-50 108 158)"/>
+      <circle cx="113" cy="148" r="3.5" fill="#D4AF6A" opacity="0.5"/>
+    </svg>
+    <!-- Bottom-right -->
+    <svg class="br" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10 250 C50 210, 90 180, 110 150" stroke="#7A9E7E" stroke-width="1.5" fill="none"/>
+      <ellipse cx="80" cy="195" rx="28" ry="12" fill="#A8C4AA" transform="rotate(-30 80 195)"/>
+      <ellipse cx="108" cy="158" rx="22" ry="10" fill="#7A9E7E" transform="rotate(-50 108 158)"/>
+      <circle cx="113" cy="148" r="3.5" fill="#D4AF6A" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <div class="gold-line" style="margin-bottom: 24px;"></div>
+  <p class="hero-sub">We Are Getting Married · 我们结婚啦</p>
+
+  <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0;">
+    <span class="hero-names-cn">王阳</span>
+    <span class="hero-ampersand">&</span>
+    <span class="hero-names-cn">陆弈君</span>
+  </div>
+
+  <p class="hero-names-en">Carl Wang &amp; Yolanda Lu</p>
+
+  <div class="gold-line"></div>
+
+  <p class="hero-date" style="margin-top: 32px;">2026 · X · III</p>
+  <p class="hero-venue-hero">水月周庄铂尔曼酒店 · Pullman Zhouzhuang</p>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ── WEDDING DETAILS ── -->
+<section>
+  <div class="section-label">
+    <div class="line"></div>
+    <div class="section-label-text">
+      <span class="cn">婚礼详情</span>
+      <span class="en">Wedding Details</span>
+    </div>
+    <div class="line"></div>
+  </div>
+
+  <div class="details-grid">
+    <div class="detail-card">
+      <span class="detail-icon">📅</span>
+      <div class="detail-title">婚礼日期</div>
+      <div class="detail-title-en">Date</div>
+      <div class="detail-main">2026年10月3日</div>
+      <div class="detail-sub">October 3rd, 2026<br>国庆黄金周 · National Holiday</div>
+    </div>
+    <div class="detail-card">
+      <span class="detail-icon">🏨</span>
+      <div class="detail-title">婚礼地点</div>
+      <div class="detail-title-en">Venue</div>
+      <div class="detail-main" style="font-size:15px;">水月周庄铂尔曼酒店</div>
+      <div class="detail-sub">Pullman Zhouzhuang</div>
+    </div>
+    <div class="detail-card">
+      <span class="detail-icon">📍</span>
+      <div class="detail-title">酒店地址</div>
+      <div class="detail-title-en">Address</div>
+      <div class="detail-main" style="font-size:14px; line-height:1.5;">全旺路88号</div>
+      <div class="detail-sub">88 Quanwang Road, Zhouzhuang<br>昆山市，江苏省 215325</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="line"></div><span class="divider-leaf">🌿</span><div class="line"></div></div>
+
+<!-- ── VENUE ── -->
+<section>
+  <div class="section-label">
+    <div class="line"></div>
+    <div class="section-label-text">
+      <span class="cn">婚礼酒店</span>
+      <span class="en">Our Venue</span>
+    </div>
+    <div class="line"></div>
+  </div>
+  <div class="venue-block">
+    <div class="venue-name-cn">水月周庄铂尔曼酒店</div>
+    <div class="venue-name-en">Pullman Zhouzhuang Water Moon Resort</div>
+    <div class="venue-address">
+      全旺路88号，周庄镇，昆山市，江苏省，中国 215325<br>
+      <span style="color: var(--text-pale);">88 Quanwang Road, Zhouzhuang Town, Kunshan City, Jiangsu Province, China 215325</span>
+    </div>
+    <a href="https://maps.google.com/?q=Pullman+Zhouzhuang+Water+Moon+Resort" target="_blank" class="map-btn">
+      🗺 在地图中查看 · Open in Maps
+    </a>
+  </div>
+</section>
+
+<div class="divider"><div class="line"></div><span class="divider-leaf">🌿</span><div class="line"></div></div>
+
+<!-- ── GETTING THERE ── -->
+<section>
+  <div class="section-label">
+    <div class="line"></div>
+    <div class="section-label-text">
+      <span class="cn">交通指南</span>
+      <span class="en">Getting There</span>
+    </div>
+    <div class="line"></div>
+  </div>
+
+  <p style="text-align:center; font-size:13px; color:var(--text-light); margin-bottom:32px; line-height:1.8;">
+    <span style="font-family:'Noto Serif SC',serif;">周庄位于上海与苏州之间，交通便利。</span><br>
+    <span style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px; color:var(--text-pale);">Zhouzhuang is conveniently located between Shanghai and Suzhou.</span>
+  </p>
+
+  <div class="transport-steps">
+
+    <!-- Route 1: Train -->
+    <div class="transport-route">
+      <div class="route-header">
+        <span class="route-icon">✈️ → 🚄</span>
+        <div>
+          <div class="route-title-cn">方案一：高铁路线（推荐）</div>
+          <div class="route-title-en">Option 1: High-Speed Rail (Recommended)</div>
+        </div>
+      </div>
+      <div class="route-body">
+        <div class="route-step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <strong>抵达上海浦东国际机场 (PVG)</strong>
+            <span class="en">Arrive at Shanghai Pudong International Airport (PVG)</span>
+          </div>
+        </div>
+        <div class="route-step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <strong>乘坐高铁至苏州南站</strong> — 约 1 小时<br>
+            <span style="font-size:12px; color:var(--text-pale);">可先乘地铁2号线至虹桥火车站转乘高铁</span>
+            <span class="en">Take high-speed train to Suzhou South Station (~1 hour). Take Metro Line 2 to Hongqiao Railway Station first.</span>
+          </div>
+        </div>
+        <div class="route-step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <strong>打车/网约车至周庄酒店</strong> — 约 30–40 分钟<br>
+            <span style="font-size:12px; color:var(--text-pale);">可用滴滴出行 (DiDi) 或 高德打车</span>
+            <span class="en">Take a taxi or DiDi ride to the hotel (~30–40 min). Apps: DiDi or AMap (Gaode).</span>
+          </div>
+        </div>
+        <div style="margin-top:12px; padding: 10px 14px; background: var(--sage-pale); border-radius:3px; font-size:12px; color:var(--sage);">
+          🕐 总耗时约 2–2.5 小时 · Total ~2–2.5 hours
+        </div>
+      </div>
+    </div>
+
+    <!-- Route 2: Direct Taxi -->
+    <div class="transport-route">
+      <div class="route-header">
+        <span class="route-icon">✈️ → 🚕</span>
+        <div>
+          <div class="route-title-cn">方案二：机场直达打车</div>
+          <div class="route-title-en">Option 2: Direct Taxi from Airport</div>
+        </div>
+      </div>
+      <div class="route-body">
+        <div class="route-step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <strong>抵达上海浦东国际机场 (PVG)</strong>
+            <span class="en">Arrive at Shanghai Pudong International Airport (PVG)</span>
+          </div>
+        </div>
+        <div class="route-step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <strong>直接打车至水月周庄铂尔曼酒店</strong> — 约 1.5–2 小时<br>
+            <span style="font-size:12px; color:var(--text-pale);">可使用滴滴出行 App 预约，或在机场出租车排队处乘车</span>
+            <span class="en">Take a direct taxi or DiDi to Pullman Zhouzhuang (~1.5–2 hours). Use DiDi app or join taxi queue at arrivals.</span>
+          </div>
+        </div>
+        <div style="margin-top:12px; padding: 10px 14px; background: var(--sage-pale); border-radius:3px; font-size:12px; color:var(--sage);">
+          💡 适合行李较多或多人出行时分摊费用 · Best for groups or heavy luggage
+        </div>
+      </div>
+    </div>
+
+    <!-- Useful Apps -->
+    <div class="transport-route">
+      <div class="route-header">
+        <span class="route-icon">📱</span>
+        <div>
+          <div class="route-title-cn">国际友人实用 App</div>
+          <div class="route-title-en">Useful Apps for International Guests</div>
+        </div>
+      </div>
+      <div class="route-body">
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size:12px; color:var(--text-light);">
+          <div>🚕 <strong>DiDi (滴滴)</strong><br>打车 · Ride-hailing</div>
+          <div>🗺 <strong>AMap / 高德地图</strong><br>导航 · Navigation</div>
+          <div>💬 <strong>WeChat (微信)</strong><br>联系我们 · Contact us</div>
+          <div>💳 <strong>Alipay / 支付宝</strong><br>移动支付 · Mobile payments</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="line"></div><span class="divider-leaf">🌿</span><div class="line"></div></div>
+
+<!-- ── ATTRACTIONS ── -->
+<section>
+  <div class="section-label">
+    <div class="line"></div>
+    <div class="section-label-text">
+      <span class="cn">周边景点</span>
+      <span class="en">Nearby Attractions</span>
+    </div>
+    <div class="line"></div>
+  </div>
+
+  <p style="text-align:center; font-size:13px; color:var(--text-light); margin-bottom:32px; line-height:1.8;">
+    <span style="font-family:'Noto Serif SC',serif;">趁此机会，探索美丽的江南水乡。</span><br>
+    <span style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px; color:var(--text-pale);">Take this opportunity to explore the beautiful waterways of Jiangnan.</span>
+  </p>
+
+  <div class="attractions-grid">
+    <div class="attraction-card">
+      <div class="attraction-visual">🌊</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">周庄古镇</div>
+        <div class="attraction-name-en">Zhouzhuang Ancient Water Town</div>
+        <div class="attraction-desc">
+          中国最著名的水乡古镇之一，小桥流水、古宅画舫，宛如江南水墨画。<br><br>
+          <em>One of China's most celebrated ancient water towns — stone bridges, flowing canals, and Ming-dynasty houses create a living ink painting.</em>
+        </div>
+      </div>
+    </div>
+    <div class="attraction-card">
+      <div class="attraction-visual">🌉</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">双桥 · 世德桥 & 永安桥</div>
+        <div class="attraction-name-en">Twin Bridges</div>
+        <div class="attraction-desc">
+          周庄的标志性建筑，由两座相连的古桥组成，曾被著名画家陈逸飞绘入画作，享誉海外。<br><br>
+          <em>The iconic twin stone bridges immortalized in Chen Yifei's world-famous painting — a perfect photo opportunity.</em>
+        </div>
+      </div>
+    </div>
+    <div class="attraction-card">
+      <div class="attraction-visual">🏛️</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">沈厅 & 张厅</div>
+        <div class="attraction-name-en">Shen's House & Zhang's House</div>
+        <div class="attraction-desc">
+          保存完好的明清古宅大院，感受数百年江南望族的生活历史与文化底蕴。<br><br>
+          <em>Beautifully preserved Ming-Qing dynasty mansions offering a glimpse into centuries of Jiangnan family life and culture.</em>
+        </div>
+      </div>
+    </div>
+    <div class="attraction-card">
+      <div class="attraction-visual">⛵</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">摇橹船游古镇</div>
+        <div class="attraction-name-en">Gondola Boat Ride</div>
+        <div class="attraction-desc">
+          乘坐摇橹木船穿行于古镇水巷之间，是感受周庄最诗意浪漫的方式。<br><br>
+          <em>Glide through the ancient canals on a traditional wooden gondola — the most romantic way to experience Zhouzhuang.</em>
+        </div>
+      </div>
+    </div>
+    <div class="attraction-card">
+      <div class="attraction-visual">🛕</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">全福寺</div>
+        <div class="attraction-name-en">Quanfu Temple</div>
+        <div class="attraction-desc">
+          建于元代的千年古刹，坐落于南湖之上，香火旺盛，风景秀丽，是感受江南禅意的好去处。<br><br>
+          <em>A Yuan-dynasty Buddhist temple rising above South Lake — serene, historic, and beautifully scenic.</em>
+        </div>
+      </div>
+    </div>
+    <div class="attraction-card">
+      <div class="attraction-visual">🍜</div>
+      <div class="attraction-body">
+        <div class="attraction-name-cn">周庄美食</div>
+        <div class="attraction-name-en">Local Cuisine</div>
+        <div class="attraction-desc">
+          别忘了品尝万三蹄（红烧猪蹄）、芡实糕、莲藕排骨汤等正宗周庄特色小吃！<br><br>
+          <em>Don't miss Wansan Pork Knuckle, water chestnut cake, and lotus root soup — Zhouzhuang's signature local flavors.</em>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="line"></div><span class="divider-leaf">🌿</span><div class="line"></div></div>
+
+<!-- ── RSVP ── -->
+<section id="rsvp">
+  <div class="section-label">
+    <div class="line"></div>
+    <div class="section-label-text">
+      <span class="cn">回复出席</span>
+      <span class="en">RSVP</span>
+    </div>
+    <div class="line"></div>
+  </div>
+
+  <div class="rsvp-section">
+    <div class="rsvp-note">
+      <span class="cn">请于 2026年9月1日 前回复，以便我们妥善安排。</span>
+      <span class="en">Kindly reply by September 1st, 2026 so we can make arrangements for you.</span>
+    </div>
+
+    <form id="rsvpForm">
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label><span class="cn">您的姓名</span> Your Name *</label>
+          <input type="text" id="guestName" placeholder="姓名 / Full Name" required>
+        </div>
+
+        <div class="form-group">
+          <label><span class="cn">您的邮箱</span> Your Email *</label>
+          <input type="email" id="guestEmail" placeholder="your@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label><span class="cn">出席人数</span> Number of Guests *</label>
+          <select id="guestCount" required>
+            <option value="">请选择 / Please select</option>
+            <option value="1">1 人 / Person</option>
+            <option value="2">2 人 / Persons</option>
+            <option value="3">3 人 / Persons</option>
+            <option value="4">4 人 / Persons</option>
+            <option value="5+">5 人以上 / 5+ Persons</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label><span class="cn">是否需要酒店房间</span> Hotel Room Needed? *</label>
+          <select id="hotelNeeded" required onchange="toggleHotel(this.value)">
+            <option value="">请选择 / Please select</option>
+            <option value="yes">需要 / Yes, please</option>
+            <option value="no">不需要 / No, thank you</option>
+          </select>
+        </div>
+
+        <div class="hotel-fields" id="hotelFields">
+          <div class="form-group">
+            <label><span class="cn">入住日期</span> Check-in Date</label>
+            <input type="date" id="checkin" min="2026-09-28" max="2026-10-10">
+          </div>
+          <div class="form-group">
+            <label><span class="cn">退房日期</span> Check-out Date</label>
+            <input type="date" id="checkout" min="2026-09-29" max="2026-10-12">
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label><span class="cn">特殊需求或留言</span> Dietary Needs / Message (optional)</label>
+          <textarea id="message" rows="3" placeholder="过敏食物、饮食要求或任何留言 / Food allergies, dietary requirements, or a message for us…"></textarea>
+        </div>
+
+        <div class="form-group full">
+          <button type="submit" class="submit-btn">送出回复 · Submit RSVP</button>
+        </div>
+
+      </div>
+    </form>
+
+    <div class="success-msg" id="successMsg">
+      <span class="cn">🎉 谢谢您的回复！</span>
+      <span class="en">Thank you so much — we cannot wait to celebrate with you!</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="gold-line"></div>
+  <div class="footer-names">Carl &amp; Yolanda</div>
+  <div class="footer-date" style="font-family:'Noto Serif SC',serif; letter-spacing:4px; margin-bottom:8px;">王阳 &amp; 陆弈君</div>
+  <div class="footer-date">October 3rd, 2026 · 周庄，江苏</div>
+  <div style="margin-top: 24px;">
+    <div class="gold-line"></div>
+  </div>
+</footer>
+
+<script>
+  function toggleHotel(val) {
+    const fields = document.getElementById('hotelFields');
+    if (val === 'yes') {
+      fields.classList.add('visible');
+      fields.style.display = 'contents';
+    } else {
+      fields.classList.remove('visible');
+      fields.style.display = 'none';
+    }
+  }
+
+  document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name      = document.getElementById('guestName').value;
+    const email     = document.getElementById('guestEmail').value;
+    const count     = document.getElementById('guestCount').value;
+    const hotel     = document.getElementById('hotelNeeded').value;
+    const checkin   = document.getElementById('checkin').value;
+    const checkout  = document.getElementById('checkout').value;
+    const message   = document.getElementById('message').value;
+
+    const hotelLine = hotel === 'yes'
+      ? `需要酒店 / Hotel Needed: Yes\n入住 / Check-in: ${checkin}\n退房 / Check-out: ${checkout}\n`
+      : `需要酒店 / Hotel Needed: No\n`;
+
+    const body = encodeURIComponent(
+`【婚礼回复 / RSVP】王阳 & 陆弈君 婚礼
+
+姓名 / Guest Name: ${name}
+邮箱 / Email: ${email}
+出席人数 / Number of Guests: ${count}
+${hotelLine}
+留言 / Message: ${message || '无 / None'}
+
+---
+回复于 ${new Date().toLocaleString('zh-CN')}
+Submitted on ${new Date().toLocaleString('en-US')}
+`);
+
+    const subject = encodeURIComponent(`【婚礼回复】${name} · RSVP for Carl & Yolanda's Wedding`);
+    const mailto  = `mailto:luyijun1997@gmail.com?subject=${subject}&body=${body}`;
+
+    window.location.href = mailto;
+
+    setTimeout(() => {
+      document.getElementById('rsvpForm').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+    }, 800);
+  });
+</script>
+
+</body>
+</html>
